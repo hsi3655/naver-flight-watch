@@ -6,9 +6,9 @@
    "ret": "2027-03-22",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 247300,
+   "price": 295200,
    "discount": false,
-   "general": 247300,
+   "general": 295200,
    "airlines": "파라타항공",
    "times": [
     "08:55",
@@ -17,6 +17,24 @@
     "19:35"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270320/KIX-ICN-20270322?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
+   "dep": "2027-03-06",
+   "ret": "2027-03-08",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 314400,
+   "discount": false,
+   "general": 314400,
+   "airlines": "파라타항공",
+   "times": [
+    "08:55",
+    "10:45",
+    "17:35",
+    "19:35"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270306/KIX-ICN-20270308?adult=1&fareType=Y"
   },
   {
    "group": "네이버페이",
@@ -35,42 +53,6 @@
     "19:35"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270213/KIX-ICN-20270215?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-03-06",
-   "ret": "2027-03-08",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 333500,
-   "discount": false,
-   "general": 333500,
-   "airlines": "파라타항공",
-   "times": [
-    "08:55",
-    "10:45",
-    "17:35",
-    "19:35"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270306/KIX-ICN-20270308?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-08-20",
-   "ret": "2027-08-22",
-   "pattern": "금~일",
-   "origin": "ICN",
-   "price": 335120,
-   "discount": false,
-   "general": 335120,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270820/KIX-ICN-20270822?adult=1&fareType=Y"
   },
   {
    "group": "네이버페이",
@@ -110,31 +92,13 @@
   },
   {
    "group": "네이버페이",
-   "dep": "2027-09-25",
-   "ret": "2027-09-27",
+   "dep": "2027-08-28",
+   "ret": "2027-08-30",
    "pattern": "토~월",
    "origin": "ICN",
    "price": 335120,
    "discount": false,
    "general": 335120,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270925/KIX-ICN-20270927?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-08-28",
-   "ret": "2027-08-30",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 338700,
-   "discount": true,
-   "general": 341100,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -150,6 +114,24 @@
    "ret": "2027-09-06",
    "pattern": "토~월",
    "origin": "ICN",
+   "price": 335120,
+   "discount": false,
+   "general": 335120,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270904/KIX-ICN-20270906?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
+   "dep": "2027-08-20",
+   "ret": "2027-08-22",
+   "pattern": "금~일",
+   "origin": "ICN",
    "price": 338700,
    "discount": true,
    "general": 341100,
@@ -160,7 +142,25 @@
     "14:30",
     "16:30"
    ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270904/KIX-ICN-20270906?adult=1&fareType=Y"
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270820/KIX-ICN-20270822?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
+   "dep": "2027-09-25",
+   "ret": "2027-09-27",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 338700,
+   "discount": true,
+   "general": 341100,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270925/KIX-ICN-20270927?adult=1&fareType=Y"
   },
   {
    "group": "네이버페이",
@@ -188,9 +188,9 @@
    "ret": "2027-03-22",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 247300,
+   "price": 295200,
    "discount": true,
-   "general": 247300,
+   "general": 295200,
    "airlines": "파라타항공",
    "times": [
     "08:55",
@@ -202,13 +202,31 @@
   },
   {
    "group": "우리카드",
+   "dep": "2027-03-06",
+   "ret": "2027-03-08",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 314400,
+   "discount": true,
+   "general": 314400,
+   "airlines": "파라타항공",
+   "times": [
+    "08:55",
+    "10:45",
+    "17:35",
+    "19:35"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270306/KIX-ICN-20270308?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
    "dep": "2027-08-20",
    "ret": "2027-08-22",
    "pattern": "금~일",
    "origin": "ICN",
    "price": 332900,
    "discount": true,
-   "general": 335120,
+   "general": 341100,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -262,7 +280,7 @@
    "origin": "ICN",
    "price": 332900,
    "discount": true,
-   "general": 341100,
+   "general": 335120,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -280,7 +298,7 @@
    "origin": "ICN",
    "price": 332900,
    "discount": true,
-   "general": 341100,
+   "general": 335120,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -298,7 +316,7 @@
    "origin": "ICN",
    "price": 332900,
    "discount": true,
-   "general": 335120,
+   "general": 341100,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -325,24 +343,6 @@
     "19:35"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270213/KIX-ICN-20270215?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-03-06",
-   "ret": "2027-03-08",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 333500,
-   "discount": true,
-   "general": 333500,
-   "airlines": "파라타항공",
-   "times": [
-    "08:55",
-    "10:45",
-    "17:35",
-    "19:35"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270306/KIX-ICN-20270308?adult=1&fareType=Y"
   },
   {
    "group": "우리카드",
