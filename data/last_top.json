@@ -2,6 +2,42 @@
  "네이버페이": [
   {
    "group": "네이버페이",
+   "dep": "2027-08-28",
+   "ret": "2027-08-30",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 330140,
+   "discount": false,
+   "general": 330140,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270828/KIX-ICN-20270830?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
+   "dep": "2027-08-21",
+   "ret": "2027-08-23",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 330256,
+   "discount": false,
+   "general": 330256,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270821/KIX-ICN-20270823?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
    "dep": "2027-08-20",
    "ret": "2027-08-22",
    "pattern": "금~일",
@@ -20,24 +56,6 @@
   },
   {
    "group": "네이버페이",
-   "dep": "2027-08-21",
-   "ret": "2027-08-23",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 331570,
-   "discount": true,
-   "general": 332300,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270821/KIX-ICN-20270823?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
    "dep": "2027-08-27",
    "ret": "2027-08-29",
    "pattern": "금~일",
@@ -53,24 +71,6 @@
     "16:30"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270827/KIX-ICN-20270829?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-08-28",
-   "ret": "2027-08-30",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 331570,
-   "discount": true,
-   "general": 332300,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270828/KIX-ICN-20270830?adult=1&fareType=Y"
   },
   {
    "group": "네이버페이",
@@ -114,9 +114,9 @@
    "ret": "2027-03-08",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 343700,
+   "price": 342661,
    "discount": false,
-   "general": 343700,
+   "general": 342661,
    "airlines": "이스타항공 → 제주항공",
    "times": [
     "09:55",
@@ -125,24 +125,6 @@
     "19:10"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270306/KIX-ICN-20270308?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-09-03",
-   "ret": "2027-09-05",
-   "pattern": "금~일",
-   "origin": "ICN",
-   "price": 349400,
-   "discount": false,
-   "general": 349400,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270903/KIX-ICN-20270905?adult=1&fareType=Y"
   },
   {
    "group": "네이버페이",
@@ -179,6 +161,24 @@
     "16:30"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270417/KIX-ICN-20270419?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
+   "dep": "2027-04-24",
+   "ret": "2027-04-26",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 349500,
+   "discount": false,
+   "general": 349500,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270424/KIX-ICN-20270426?adult=1&fareType=Y"
   }
  ],
  "우리카드": [
@@ -208,7 +208,7 @@
    "origin": "ICN",
    "price": 323300,
    "discount": true,
-   "general": 332300,
+   "general": 330256,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -244,7 +244,7 @@
    "origin": "ICN",
    "price": 323300,
    "discount": true,
-   "general": 332300,
+   "general": 330140,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -298,7 +298,7 @@
    "origin": "ICN",
    "price": 339000,
    "discount": true,
-   "general": 350600,
+   "general": 350283,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -352,7 +352,7 @@
    "origin": "ICN",
    "price": 341000,
    "discount": true,
-   "general": 349400,
+   "general": 349500,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
