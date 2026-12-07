@@ -8,7 +8,7 @@
    "origin": "ICN",
    "price": 327770,
    "discount": true,
-   "general": 332300,
+   "general": 330256,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -44,7 +44,7 @@
    "origin": "ICN",
    "price": 327770,
    "discount": true,
-   "general": 332300,
+   "general": 330125,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -80,7 +80,7 @@
    "origin": "ICN",
    "price": 327770,
    "discount": true,
-   "general": 330140,
+   "general": 332300,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -114,7 +114,7 @@
    "ret": "2027-05-24",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 346270,
+   "price": 346370,
    "discount": true,
    "general": 349500,
    "airlines": "트리니티항공",
@@ -132,7 +132,7 @@
    "ret": "2027-05-31",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 346270,
+   "price": 346370,
    "discount": true,
    "general": 349500,
    "airlines": "트리니티항공",
@@ -146,11 +146,29 @@
   },
   {
    "group": "네이버페이",
+   "dep": "2027-06-05",
+   "ret": "2027-06-07",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 346370,
+   "discount": true,
+   "general": 349500,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270605/KIX-ICN-20270607?adult=1&fareType=Y"
+  },
+  {
+   "group": "네이버페이",
    "dep": "2027-06-12",
    "ret": "2027-06-14",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 346270,
+   "price": 346370,
    "discount": true,
    "general": 349500,
    "airlines": "트리니티항공",
@@ -161,24 +179,6 @@
     "16:30"
    ],
    "url": "https://flight.naver.com/flights/international/ICN-KIX-20270612/KIX-ICN-20270614?adult=1&fareType=Y"
-  },
-  {
-   "group": "네이버페이",
-   "dep": "2027-06-19",
-   "ret": "2027-06-21",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 346270,
-   "discount": true,
-   "general": 349500,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270619/KIX-ICN-20270621?adult=1&fareType=Y"
   }
  ],
  "우리카드": [
@@ -190,7 +190,7 @@
    "origin": "ICN",
    "price": 323300,
    "discount": true,
-   "general": 332300,
+   "general": 330256,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -226,7 +226,7 @@
    "origin": "ICN",
    "price": 323300,
    "discount": true,
-   "general": 332300,
+   "general": 330125,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -262,7 +262,7 @@
    "origin": "ICN",
    "price": 324600,
    "discount": true,
-   "general": 330140,
+   "general": 332300,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
@@ -352,7 +352,7 @@
    "origin": "ICN",
    "price": 341000,
    "discount": true,
-   "general": 349400,
+   "general": 349500,
    "airlines": "트리니티항공",
    "times": [
     "08:00",
