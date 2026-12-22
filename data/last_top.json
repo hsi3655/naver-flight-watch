@@ -6,7 +6,7 @@
    "ret": "2027-08-22",
    "pattern": "금~일",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -24,7 +24,7 @@
    "ret": "2027-08-23",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -42,7 +42,7 @@
    "ret": "2027-08-29",
    "pattern": "금~일",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -60,7 +60,7 @@
    "ret": "2027-08-30",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -78,7 +78,7 @@
    "ret": "2027-09-06",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -96,7 +96,7 @@
    "ret": "2027-09-27",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 322670,
+   "price": 321670,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -114,13 +114,13 @@
    "ret": "2027-05-24",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326600,
+   "price": 326700,
    "discount": true,
    "general": 327488,
    "airlines": "진에어",
    "times": [
-    "09:40",
-    "11:40",
+    "10:20",
+    "12:20",
     "12:40",
     "14:40"
    ],
@@ -132,9 +132,9 @@
    "ret": "2027-05-31",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326600,
+   "price": 326700,
    "discount": true,
-   "general": 332600,
+   "general": 333504,
    "airlines": "진에어",
    "times": [
     "10:20",
@@ -150,7 +150,7 @@
    "ret": "2027-06-07",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326600,
+   "price": 326700,
    "discount": true,
    "general": 327488,
    "airlines": "진에어",
@@ -168,13 +168,13 @@
    "ret": "2027-06-14",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326600,
+   "price": 326700,
    "discount": true,
-   "general": 332600,
+   "general": 334124,
    "airlines": "진에어",
    "times": [
-    "09:40",
-    "11:40",
+    "10:20",
+    "12:20",
     "12:40",
     "14:40"
    ],
@@ -184,11 +184,29 @@
  "우리카드": [
   {
    "group": "우리카드",
+   "dep": "2027-09-04",
+   "ret": "2027-09-06",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 321070,
+   "discount": true,
+   "general": 337200,
+   "airlines": "트리니티항공",
+   "times": [
+    "08:00",
+    "10:05",
+    "14:30",
+    "16:30"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270904/KIX-ICN-20270906?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
    "dep": "2027-09-25",
    "ret": "2027-09-27",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326570,
+   "price": 321070,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -202,11 +220,119 @@
   },
   {
    "group": "우리카드",
+   "dep": "2027-07-03",
+   "ret": "2027-07-05",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325100,
+   "discount": true,
+   "general": 327488,
+   "airlines": "진에어",
+   "times": [
+    "09:40",
+    "11:40",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270703/KIX-ICN-20270705?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
+   "dep": "2027-07-10",
+   "ret": "2027-07-12",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325100,
+   "discount": true,
+   "general": 334124,
+   "airlines": "진에어",
+   "times": [
+    "10:20",
+    "12:20",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270710/KIX-ICN-20270712?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
+   "dep": "2027-06-05",
+   "ret": "2027-06-07",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325300,
+   "discount": true,
+   "general": 327488,
+   "airlines": "진에어",
+   "times": [
+    "09:40",
+    "11:40",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270605/KIX-ICN-20270607?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
+   "dep": "2027-06-12",
+   "ret": "2027-06-14",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325300,
+   "discount": true,
+   "general": 334124,
+   "airlines": "진에어",
+   "times": [
+    "10:20",
+    "12:20",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270612/KIX-ICN-20270614?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
+   "dep": "2027-06-19",
+   "ret": "2027-06-21",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325300,
+   "discount": true,
+   "general": 327528,
+   "airlines": "진에어",
+   "times": [
+    "09:40",
+    "11:40",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270619/KIX-ICN-20270621?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
+   "dep": "2027-06-26",
+   "ret": "2027-06-28",
+   "pattern": "토~월",
+   "origin": "ICN",
+   "price": 325300,
+   "discount": true,
+   "general": 334124,
+   "airlines": "진에어",
+   "times": [
+    "09:40",
+    "11:40",
+    "12:40",
+    "14:40"
+   ],
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270626/KIX-ICN-20270628?adult=1&fareType=Y"
+  },
+  {
+   "group": "우리카드",
    "dep": "2027-08-20",
    "ret": "2027-08-22",
    "pattern": "금~일",
    "origin": "ICN",
-   "price": 326900,
+   "price": 327070,
    "discount": true,
    "general": 337200,
    "airlines": "트리니티항공",
@@ -224,60 +350,6 @@
    "ret": "2027-08-23",
    "pattern": "토~월",
    "origin": "ICN",
-   "price": 326900,
-   "discount": true,
-   "general": 337200,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270821/KIX-ICN-20270823?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-08-27",
-   "ret": "2027-08-29",
-   "pattern": "금~일",
-   "origin": "ICN",
-   "price": 326900,
-   "discount": true,
-   "general": 337200,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270827/KIX-ICN-20270829?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-08-28",
-   "ret": "2027-08-30",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 326900,
-   "discount": true,
-   "general": 337200,
-   "airlines": "트리니티항공",
-   "times": [
-    "08:00",
-    "10:05",
-    "14:30",
-    "16:30"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270828/KIX-ICN-20270830?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-09-04",
-   "ret": "2027-09-06",
-   "pattern": "토~월",
-   "origin": "ICN",
    "price": 327070,
    "discount": true,
    "general": 337200,
@@ -288,79 +360,7 @@
     "14:30",
     "16:30"
    ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270904/KIX-ICN-20270906?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-05-22",
-   "ret": "2027-05-24",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 327488,
-   "discount": false,
-   "general": 327488,
-   "airlines": "진에어",
-   "times": [
-    "09:40",
-    "11:40",
-    "12:40",
-    "14:40"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270522/KIX-ICN-20270524?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-06-05",
-   "ret": "2027-06-07",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 327488,
-   "discount": false,
-   "general": 327488,
-   "airlines": "진에어",
-   "times": [
-    "09:40",
-    "11:40",
-    "12:40",
-    "14:40"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270605/KIX-ICN-20270607?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-06-19",
-   "ret": "2027-06-21",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 327488,
-   "discount": false,
-   "general": 327488,
-   "airlines": "진에어",
-   "times": [
-    "10:20",
-    "12:20",
-    "12:40",
-    "14:40"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270619/KIX-ICN-20270621?adult=1&fareType=Y"
-  },
-  {
-   "group": "우리카드",
-   "dep": "2027-07-03",
-   "ret": "2027-07-05",
-   "pattern": "토~월",
-   "origin": "ICN",
-   "price": 327488,
-   "discount": false,
-   "general": 327488,
-   "airlines": "진에어",
-   "times": [
-    "10:20",
-    "12:20",
-    "13:20",
-    "15:20"
-   ],
-   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270703/KIX-ICN-20270705?adult=1&fareType=Y"
+   "url": "https://flight.naver.com/flights/international/ICN-KIX-20270821/KIX-ICN-20270823?adult=1&fareType=Y"
   }
  ]
 }
