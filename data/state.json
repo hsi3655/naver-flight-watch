@@ -1,0 +1,7 @@
+{
+ "excluded_origins": [
+  "GMP"
+ ],
+ "excluded_since": "2026-12-30 14:06",
+ "excluded_reason": "검색 오류 148/148건 (error: RuntimeError: HTTP 500: )"
+}
