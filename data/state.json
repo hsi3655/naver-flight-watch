@@ -5,5 +5,5 @@
  "excluded_since": "2026-12-30 14:06",
  "excluded_reason": "검색 오류 148/148건 (error: RuntimeError: HTTP 500: )",
  "pause_hours": 24,
- "pause_until": "2027-01-02T10:34:48.814099+09:00"
+ "pause_until": "2027-01-03T17:56:53.471963+09:00"
 }
